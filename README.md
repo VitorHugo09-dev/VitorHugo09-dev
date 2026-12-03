@@ -12,8 +12,6 @@
 - 💡 Curioso por desenvolvimento
 - 🚀 Construindo aplicações web do front-end ao back-end
 - 🤖 Uso IA como ferramenta, sem abrir mão dos fundamentos
-- 🧊 De olho em web 3D, experiências interativas e robótica
-- 🎮 Fora do código: games e realidade virtual
 
 ### 🛠️ Stack
 
