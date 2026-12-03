@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A998FF&center=true&vCenter=true&width=520&height=50&lines=Desenvolvedor+Full+Stack;Front-end+%C2%B7+Back-end+%C2%B7+IA;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%C2%B7+UFJ" alt="Desenvolvedor Full Stack · Front-end · Back-end · IA" />
 
 <p>
-  Estudante de Ciência da Computação na UFJ, construindo aplicações web<br />
+  Estudante de Ciência da Computação na UFJ, construindo aplicações web
   do front-end ao back-end e usando IA no dia a dia do desenvolvimento.
 </p>
 
