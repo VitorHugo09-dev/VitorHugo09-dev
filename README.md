@@ -15,9 +15,23 @@
 
 ### 🛠️ Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,spring,git,github,figma&theme=dark&perline=9" alt="HTML, CSS, JavaScript, React, Java, Spring Boot, Git, GitHub, Figma" />
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /><br /><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=figma" width="48" alt="Figma" /><br /><sub><b>Figma</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java" /><br /><sub><b>Java</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=spring" width="48" alt="Spring Boot" /><br /><sub><b>Spring Boot</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /><br /><sub><b>GitHub</b></sub></td>
+  </tr>
+</table>
+</div>
 <p align="center">
   <img alt="IA generativa" src="https://img.shields.io/badge/IA_generativa-20252B?style=for-the-badge" />
   <img alt="API do GPT" src="https://img.shields.io/badge/API_do_GPT-20252B?style=for-the-badge" />
